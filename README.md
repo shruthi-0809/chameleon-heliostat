@@ -43,3 +43,6 @@ No build step or external game assets are required.
 - [ ] Settings persistence and reset
 - [ ] LocalStorage scores and achievements
 - [ ] Mobile portrait and landscape layouts
+
+## Development Update 1
+Chameleon Heliostat development milestone 1.
