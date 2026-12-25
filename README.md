@@ -46,3 +46,6 @@ No build step or external game assets are required.
 
 ## Development Update 1
 Chameleon Heliostat development milestone 1.
+
+## Development Update 2
+Chameleon Heliostat development milestone 2.
