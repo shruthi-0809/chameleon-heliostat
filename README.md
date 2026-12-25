@@ -94,3 +94,6 @@ Chameleon Heliostat development milestone 16.
 
 ## Development Update 17
 Chameleon Heliostat development milestone 17.
+
+## Development Update 18
+Chameleon Heliostat development milestone 18.
