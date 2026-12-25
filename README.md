@@ -1,0 +1,45 @@
+# CHAMELEON HELIOSTAT
+
+An original two-level HTML5 canvas puzzle game. Open `index.html` with VS Code Live Server.
+
+## Run
+
+1. Open the project folder in VS Code.
+2. Start Live Server (`index.html`).
+3. Use a modern desktop or mobile browser.
+
+No build step or external game assets are required.
+
+## Controls
+
+- **Mouse/touch:** tap or click a mirror, then drag to rotate it.
+- **Desktop:** Arrow Up/Down selects mirrors; Left/Right or `[`/`]` rotate.
+- **Pause:** Space or the pause button.
+- **Restart:** R.
+- **Menu/pause:** Escape.
+- Mobile rotate buttons are displayed below the canvas.
+
+## Implemented
+
+- Animated fantasy jungle menu and canvas environments
+- Two distinct levels with moving collectors
+- Rotatable mirror networks and real-time beam tracing
+- Score, combo, timer, lives, progress, three-star results
+- Predator danger zone and sentry alert system
+- Pause, restart, next level, replay and menu flows
+- Help, level selection, settings, achievements, high scores and credits
+- Persistent settings, scores, progress and achievements
+- Procedural Web Audio sound effects
+- Responsive desktop/mobile layout
+
+## Testing checklist
+
+- [ ] Main menu and every menu button
+- [ ] Both level starts
+- [ ] Mirror selection and mouse/touch/keyboard rotation
+- [ ] Collector illumination and score/combo updates
+- [ ] Timer, pause/resume, restart and Escape behavior
+- [ ] Level success, failure and next/replay/menu actions
+- [ ] Settings persistence and reset
+- [ ] LocalStorage scores and achievements
+- [ ] Mobile portrait and landscape layouts

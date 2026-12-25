@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <title>Chameleon Heliostat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="jungleBack" aria-hidden="true">
+      <div class="moon"></div><div class="canopy c1"></div><div class="canopy c2"></div>
+      <div class="vines"></div><div class="particles" id="particles"></div>
+    </div>
+
+    <main id="menu" class="screen active">
+      <section class="hero">
+        <div class="chameleon" aria-hidden="true"><div class="tail"></div><div class="body"><div class="eye"></div></div></div>
+        <h1><span>CHAMELEON</span><small>HELIOSTAT</small></h1>
+        <p>Chromatic jungle light network</p>
+      </section>
+      <nav class="menu-grid">
+        <button class="primary" data-action="levels">▶ Play Game</button>
+        <button data-panel="levels">Level Selection</button>
+        <button data-panel="help">How to Play</button>
+        <button data-panel="settings">Settings</button>
+        <button data-panel="achievements">Achievements</button>
+        <button data-panel="scores">High Scores</button>
+        <button id="soundToggle">Sound: On</button>
+        <button data-panel="credits">Credits</button>
+      </nav>
+    </main>
+
+    <section id="game" class="screen">
+      <div class="game-top">
+        <button id="pauseBtn" aria-label="Pause">Ⅱ</button>
+        <div class="hud">
+          <span>LV <b id="levelHud">1</b></span><span>Score <b id="scoreHud">0</b></span>
+          <span>Best <b id="bestHud">0</b></span><span>Time <b id="timeHud">60</b></span>
+          <span>Lives <b id="livesHud">3</b></span>
+        </div>
+        <button id="helpBtn" aria-label="Help">?</button>
+      </div>
+      <div class="missionBar"><div id="missionFill"></div><span id="missionText">0 / 2 illuminated</span></div>
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+        <div id="tutorial" class="tutorial hidden"></div>
+      </div>
+      <div class="touch-controls">
+        <button id="rotateLeft">↺ Rotate Left</button>
+        <button id="selectHint">Tap a mirror</button>
+        <button id="rotateRight">Rotate Right ↻</button>
+      </div>
+    </section>
+
+    <section id="panelScreen" class="screen overlay-screen">
+      <div class="panel">
+        <button class="close" data-close>×</button>
+        <div id="panelContent"></div>
+      </div>
+    </section>
+
+    <section id="pauseScreen" class="screen modal-screen">
+      <div class="modal">
+        <h2>Paused</h2>
+        <button id="resumeBtn" class="primary">Resume</button>
+        <button id="restartPauseBtn">Restart Level</button>
+        <button data-panel="settings">Settings</button>
+        <button id="pauseMenuBtn">Main Menu</button>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="screen modal-screen">
+      <div class="modal" id="resultModal"></div>
+    </section>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
